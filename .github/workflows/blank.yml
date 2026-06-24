@@ -1,0 +1,18 @@
+# 1. Pindah ke folder project (contoh: NexaNusantaraID)
+cd ~/NexaNusantaraID
+
+# 2. Inisialisasi Git di folder ini
+git init
+
+# 3. Kasih tau Git siapa lo (ganti dengan username & email lo)
+git config --global user.name "kiyyofficialid12"
+git config --global user.email "kiyyofficialid@gmail.com"
+
+# 4. Tambah semua file ke staging area
+git add .
+
+# 5. Commit dengan pesan
+git commit -m "Initial commit: Nexa Nusantara ID"
+
+# 6. Buat repository baru di GitHub (via browser atau pake gh)
+gh repo create NexaNusantaraID --public --source=. --remote=origin --push
